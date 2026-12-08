@@ -1,0 +1,22 @@
+{
+  "name": "module_09",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev":"nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mongoose": "^9.13.2"
+  },
+  "devDependencies": {
+    "express": "^5.3.0",
+    "nodemon": "^3.1.14"
+  }
+}
